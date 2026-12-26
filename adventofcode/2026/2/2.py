@@ -28,10 +28,21 @@ def parse(puzzle_input):
 def part1(data):
 
     """Solve part 1."""
+    # roygbv
+    dist = 0
+    cur = 'r'
+    data=data[0]
     for val in data:
-        continue
+        place = {'r': 0, 'o': 1, 'y': 2, 'g': 3, 'b': 4, 'v': 5}
+        
+        if place[cur] > place[val]:
+            dist += place[val]-place[cur]
+        else:
+            dist += place['v']-place[cur]+place[val]
+        
+        cur = val
     
-    return None
+    return dist
         
 
 def part2(data):

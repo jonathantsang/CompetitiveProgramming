@@ -29,7 +29,7 @@ def part1(data):
 
     """Solve part 1."""
     for val in data:
-        continune
+        continue
     
     return None
         
